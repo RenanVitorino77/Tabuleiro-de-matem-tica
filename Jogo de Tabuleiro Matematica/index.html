@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Tabuleiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tabuleiro Matemática</h1>
+
+  <div class="board">
+    <img src="tabuleiro.jpg" alt="Tabuleiro" class="board-img">
+    <div id="pawnA" class="pawn blue">A</div>
+    <div id="pawnB" class="pawn pink">B</div>
+  </div>
+
+  <div class="controls">
+    <div class="player-controls">
+      <h2>Time A</h2>
+      <button onclick="movePlayer('A', 1)">Avançar 1</button>
+      <button onclick="movePlayer('A', -1)">Voltar 1</button>
+    </div>
+
+    <div class="player-controls">
+      <h2>Time B</h2>
+      <button onclick="movePlayer('B', 1)">Avançar 1</button>
+      <button onclick="movePlayer('B', -1)">Voltar 1</button>
+    </div>
+  </div>
+
+  <div id="victory-message" class="victory">
+    <div class="victory-box">
+      <h1 id="victory-text"></h1>
+      <button onclick="restartGame()">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <!-- Footer corrigido -->
+  <footer>
+    Criado por <strong>Renan Vitorino</strong>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
